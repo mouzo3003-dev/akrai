@@ -1,0 +1,2 @@
+# akrai
+yapay zeka
